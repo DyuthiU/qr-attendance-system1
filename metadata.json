@@ -1,0 +1,9 @@
+
+{
+  "name": "QR-Smart Attendance Pro",
+  "description": "A high-security attendance system using time-limited QR codes and GPS geofencing to prevent proxy attendance.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
